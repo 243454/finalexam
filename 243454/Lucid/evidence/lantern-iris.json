@@ -1,0 +1,54 @@
+{
+  "atlasSha256": "dfdeec7929a4b3d11bb9ed0f5d2e1682ed72f6e93f29c37dfd4da76119bd7fb3",
+  "channel": "iris",
+  "amended": false,
+  "cases": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "status": "OK",
+  "distinctSafeVectors": 60,
+  "bestPureFloor": 9,
+  "value": "9/1",
+  "totalTickets": "1",
+  "entries": [
+    {
+      "tickets": "1",
+      "probability": "1/1",
+      "pay": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "policy": {
+        "iris/0//_": 0,
+        "echo/0//_": 0,
+        "iris/00/0/_": 0,
+        "echo/00/0/_": 1,
+        "iris/000/00/_": 0,
+        "echo/000/01/0": 0,
+        "echo/01/0/_": 1,
+        "echo/011/01/0": 0,
+        "iris/01/0/_": 1,
+        "iris/011/01/_": 0,
+        "echo/000/01/1": 0,
+        "echo/011/01/1": 1
+      }
+    }
+  ],
+  "worldWeights": [
+    "1/1",
+    "0/1",
+    "0/1",
+    "0/1"
+  ],
+  "expected": [
+    "9/1",
+    "9/1",
+    "9/1",
+    "9/1"
+  ]
+}

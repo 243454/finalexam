@@ -1,0 +1,1 @@
+REJECTED: lower bound holds in L

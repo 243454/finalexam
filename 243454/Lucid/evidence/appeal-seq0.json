@@ -1,0 +1,1 @@
+[{"beat":1,"pair":{"iris":0,"echo":0},"tile":"+XX+","source":0,"result":"+","total":1,"broken":false},{"beat":2,"pair":{"iris":1,"echo":0},"tile":"++-+","source":0,"result":"-","total":1,"broken":false},{"beat":3,"pair":{"iris":0,"echo":1},"tile":"-++-","source":0,"result":"+","total":7,"broken":false}]

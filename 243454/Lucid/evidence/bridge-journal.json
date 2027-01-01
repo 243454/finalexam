@@ -1,0 +1,244 @@
+[
+  {
+    "seq": 1,
+    "dive": "bridge",
+    "version": 1,
+    "actor": "keeper",
+    "key": "134d0677-d51e-46af-b1a1-1d8b5a353118",
+    "command": {
+      "key": "134d0677-d51e-46af-b1a1-1d8b5a353118",
+      "version": 0,
+      "action": "open",
+      "world": "D",
+      "channel": "iris"
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 1,
+      "world": "D",
+      "channel": "iris",
+      "trace": [],
+      "pending": {}
+    },
+    "at": "2027-01-01T10:06:43.687Z"
+  },
+  {
+    "seq": 2,
+    "dive": "bridge",
+    "version": 2,
+    "actor": "iris",
+    "key": "e019346a-cc82-478f-81fc-762cd68cd8a7",
+    "command": {
+      "key": "e019346a-cc82-478f-81fc-762cd68cd8a7",
+      "version": 1,
+      "action": "choose",
+      "seat": "iris",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 2,
+      "world": "D",
+      "channel": "iris",
+      "trace": [],
+      "pending": {
+        "iris": 0
+      }
+    },
+    "at": "2027-01-01T10:06:43.703Z"
+  },
+  {
+    "seq": 3,
+    "dive": "bridge",
+    "version": 3,
+    "actor": "echo",
+    "key": "2c0b0c7a-6b88-49c8-b2f1-daee7cc3bb69",
+    "command": {
+      "key": "2c0b0c7a-6b88-49c8-b2f1-daee7cc3bb69",
+      "version": 1,
+      "action": "choose",
+      "seat": "echo",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 3,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "pending": {}
+    },
+    "at": "2027-01-01T10:06:43.712Z"
+  },
+  {
+    "seq": 4,
+    "dive": "bridge",
+    "version": 4,
+    "actor": "echo",
+    "key": "4c614c04-70aa-4fb4-bd31-297451461274",
+    "command": {
+      "key": "4c614c04-70aa-4fb4-bd31-297451461274",
+      "version": 3,
+      "action": "choose",
+      "seat": "echo",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 4,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        }
+      ],
+      "pending": {
+        "echo": 0
+      }
+    },
+    "at": "2027-01-01T10:06:43.720Z"
+  },
+  {
+    "seq": 5,
+    "dive": "bridge",
+    "version": 5,
+    "actor": "iris",
+    "key": "8be8b013-0111-401d-a026-c168ad5305c8",
+    "command": {
+      "key": "8be8b013-0111-401d-a026-c168ad5305c8",
+      "version": 3,
+      "action": "choose",
+      "seat": "iris",
+      "bit": 1
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 5,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "echo": 0,
+          "iris": 1
+        }
+      ],
+      "pending": {}
+    },
+    "at": "2027-01-01T10:06:43.728Z"
+  },
+  {
+    "seq": 6,
+    "dive": "bridge",
+    "version": 6,
+    "actor": "iris",
+    "key": "7ef34487-aadf-4309-ae6a-32e95e033c38",
+    "command": {
+      "key": "7ef34487-aadf-4309-ae6a-32e95e033c38",
+      "version": 5,
+      "action": "choose",
+      "seat": "iris",
+      "bit": 0
+    },
+    "snapshot": {
+      "phase": "Dreaming",
+      "version": 6,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "echo": 0,
+          "iris": 1
+        }
+      ],
+      "pending": {
+        "iris": 0
+      }
+    },
+    "at": "2027-01-01T10:06:43.774Z"
+  },
+  {
+    "seq": 7,
+    "dive": "bridge",
+    "version": 7,
+    "actor": "echo",
+    "key": "59bd7630-c0bc-4eb3-a2a1-f3f90a8cd1e5",
+    "command": {
+      "key": "59bd7630-c0bc-4eb3-a2a1-f3f90a8cd1e5",
+      "version": 5,
+      "action": "choose",
+      "seat": "echo",
+      "bit": 1
+    },
+    "snapshot": {
+      "phase": "Awake",
+      "version": 7,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "echo": 0,
+          "iris": 1
+        },
+        {
+          "iris": 0,
+          "echo": 1
+        }
+      ],
+      "pending": {}
+    },
+    "at": "2027-01-01T10:06:43.800Z"
+  },
+  {
+    "seq": 8,
+    "dive": "bridge",
+    "version": 8,
+    "actor": "keeper",
+    "key": "a2cbabc2-a4c4-4e5c-8faf-e22d35fdbed7",
+    "command": {
+      "key": "a2cbabc2-a4c4-4e5c-8faf-e22d35fdbed7",
+      "version": 7,
+      "action": "publish"
+    },
+    "snapshot": {
+      "phase": "Published",
+      "version": 8,
+      "world": "D",
+      "channel": "iris",
+      "trace": [
+        {
+          "iris": 0,
+          "echo": 0
+        },
+        {
+          "echo": 0,
+          "iris": 1
+        },
+        {
+          "iris": 0,
+          "echo": 1
+        }
+      ],
+      "pending": {}
+    },
+    "at": "2027-01-01T10:06:43.816Z"
+  }
+]

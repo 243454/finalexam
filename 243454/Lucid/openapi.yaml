@@ -1,0 +1,60 @@
+openapi: 3.0.3
+info: {title: Lucid, version: "1.0"}
+components:
+  securitySchemes:
+    bearer: {type: http, scheme: bearer}
+  parameters:
+    id: {name: id, in: path, required: true, schema: {type: string, pattern: "^[a-z0-9-]{1,40}$"}}
+  schemas:
+    Command:
+      type: object
+      required: [key, version, action]
+      additionalProperties: false
+      properties:
+        key: {type: string, pattern: "^[A-Za-z0-9_-]{1,80}$"}
+        version: {type: integer, minimum: 0, description: "choose: guide beat reference; open/publish: journal version"}
+        action: {type: string, enum: [open, choose, publish]}
+        world: {type: string}
+        channel: {type: string, enum: [silent, iris, echo]}
+        seat: {type: string, enum: [iris, echo]}
+        bit: {type: integer, enum: [0, 1]}
+security: [{bearer: []}]
+paths:
+  /health: {get: {security: [], responses: {"200": {description: Healthy}}}}
+  /metrics: {get: {security: [], responses: {"200": {description: Prometheus text; blocked at NGINX}}}}
+  /login:
+    post:
+      security: []
+      requestBody: {content: {application/json: {schema: {type: object, required: [name, password], properties: {name: {type: string}, password: {type: string}}}}}}
+      responses: {"201": {description: Token}, "400": {description: Malformed}, "401": {description: Bad credentials}}
+  /api/atlas: {get: {responses: {"200": {description: Atlas}, "401": {description: No session}}}}
+  /api/dive/{id}:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    get:
+      parameters: [{name: at, in: query, schema: {type: integer}}]
+      responses: {"200": {description: Role-specific view}, "400": {description: Unknown version}}
+    post:
+      requestBody: {content: {application/json: {schema: {$ref: "#/components/schemas/Command"}}}}
+      responses: {"201": {description: Accepted}, "400": {description: Malformed}, "403": {description: Wrong seat}, "409": {description: Conflict}}
+  /api/dive/{id}/plan:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    get: {parameters: [{name: channel, in: query, schema: {type: string}}], responses: {"200": {description: Policy search}}}
+  /api/dive/{id}/check:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    post: {responses: {"201": {description: Policy evaluation}}}
+  /api/dive/{id}/mix:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    post: {responses: {"201": {description: Lottery evaluation}, "400": {description: Unsafe or invalid entry}}}
+  /api/dive/{id}/events:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    get: {responses: {"200": {description: Journal}, "403": {description: Guide before publication}}}
+  /api/dive/{id}/feed:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    get: {parameters: [{name: after, in: query, schema: {type: integer}}], responses: {"200": {description: Server-sent events}}}
+  /api/dive/{id}/notes:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    get: {responses: {"200": {description: Notes}}}
+    post: {responses: {"201": {description: Stored}, "409": {description: Unpublished or tag in use}}}
+  /api/dive/{id}/bulletins:
+    parameters: [{$ref: "#/components/parameters/id"}]
+    get: {responses: {"200": {description: Projections}, "403": {description: Keeper only}}}

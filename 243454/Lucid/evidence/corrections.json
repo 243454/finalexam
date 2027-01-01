@@ -1,0 +1,4 @@
+[
+  {"sequence":1,"world":"D","from":1,"to":3,"tiles":["-XX+","++++"],"author":"keeper","reason":"synthetic appeal 1"},
+  {"sequence":2,"world":"D","from":2,"to":4,"tiles":["++X+","++++"],"author":"keeper","reason":"synthetic appeal 2"}
+]

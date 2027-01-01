@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "world": "K",
+      "best": 10,
+      "plan": "00 01 00"
+    },
+    {
+      "world": "L",
+      "best": 10,
+      "plan": "00 00 01"
+    },
+    {
+      "world": "M",
+      "best": 10,
+      "plan": "00 00 01"
+    },
+    {
+      "world": "N",
+      "best": 10,
+      "plan": "00 00 00"
+    },
+    {
+      "world": "P",
+      "best": 10,
+      "plan": "00 00 01"
+    },
+    {
+      "world": "Q",
+      "best": 10,
+      "plan": "00 01 00"
+    },
+    {
+      "world": "R",
+      "best": 10,
+      "plan": "00 00 00"
+    }
+  ],
+  "minimum": 10
+}

@@ -1,0 +1,14 @@
+Release: exam submission 2027-01-01
+REPORT.pdf        explanation and limitations
+src web           application        tests  automated cases
+scripts           certify.cjs, check.cjs (independent), keeper, linear, correct, generate, race
+data ops          atlases, deployment, Postman
+evidence          certificates, rejection, rehearsal journals/views, load, tests
+Reproduce: npm ci && npm run check && npm run build && npm test
+           node scripts/check.cjs data/tidal.json evidence/tidal-iris.json
+OPERATING.md      local and network paths, reproductions
+openapi.yaml      API documentation
+ops/Lucid.postman_collection.json   supplied collection (not re-run)
+ops/schema.sql    database schema (not TypeORM migrations)
+Not included: browser end-to-end journeys, PostgreSQL/Redis integration tests,
+release history, incident evidence, repository reference.

@@ -1,0 +1,332 @@
+
+> lucid-dream@1.0.0 test
+> node --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: first cue
+ok 1 - first cue
+  ---
+  duration_ms: 0.957471
+  type: 'test'
+  ...
+# Subtest: sleeper
+ok 2 - sleeper
+  ---
+  duration_ms: 0.169398
+  type: 'test'
+  ...
+# Subtest: keeper
+ok 3 - keeper
+  ---
+  duration_ms: 0.473667
+  type: 'test'
+  ...
+# Subtest: no score yet
+ok 4 - no score yet
+  ---
+  duration_ms: 0.16493
+  type: 'test'
+  ...
+# Subtest: first request
+ok 5 - first request
+  ---
+  duration_ms: 0.347775
+  type: 'test'
+  ...
+# Subtest: roster
+ok 6 - roster
+  ---
+  duration_ms: 0.2081
+  type: 'test'
+  ...
+# Subtest: frame
+ok 7 - frame
+  ---
+  duration_ms: 0.21641
+  type: 'test'
+  ...
+# Subtest: lens
+ok 8 - lens
+  ---
+  duration_ms: 0.183705
+  type: 'test'
+  ...
+# Subtest: opening version
+ok 9 - opening version
+  ---
+  duration_ms: 0.270863
+  type: 'test'
+  ...
+# Subtest: seal
+ok 10 - seal
+  ---
+  duration_ms: 0.432129
+  type: 'test'
+  ...
+# Subtest: both seats accept one beat reference, iris first
+ok 11 - both seats accept one beat reference, iris first
+  ---
+  duration_ms: 1.361383
+  type: 'test'
+  ...
+# Subtest: both seats accept one beat reference, echo first
+ok 12 - both seats accept one beat reference, echo first
+  ---
+  duration_ms: 0.218989
+  type: 'test'
+  ...
+# Subtest: iris view is unchanged by the sealed echo bit
+ok 13 - iris view is unchanged by the sealed echo bit
+  ---
+  duration_ms: 0.855922
+  type: 'test'
+  ...
+# Subtest: echo view is unchanged by the sealed iris bit
+ok 14 - echo view is unchanged by the sealed iris bit
+  ---
+  duration_ms: 0.259376
+  type: 'test'
+  ...
+# Subtest: second bit from one seat is refused
+ok 15 - second bit from one seat is refused
+  ---
+  duration_ms: 0.497419
+  type: 'test'
+  ...
+# Subtest: stale beat is refused
+ok 16 - stale beat is refused
+  ---
+  duration_ms: 0.183567
+  type: 'test'
+  ...
+# Subtest: paired views, iris, channel silent
+ok 17 - paired views, iris, channel silent
+  ---
+  duration_ms: 0.5874
+  type: 'test'
+  ...
+# Subtest: paired views, echo, channel silent
+ok 18 - paired views, echo, channel silent
+  ---
+  duration_ms: 0.246331
+  type: 'test'
+  ...
+# Subtest: paired views, iris, channel iris
+ok 19 - paired views, iris, channel iris
+  ---
+  duration_ms: 0.45594
+  type: 'test'
+  ...
+# Subtest: paired views, echo, channel iris
+ok 20 - paired views, echo, channel iris
+  ---
+  duration_ms: 0.404215
+  type: 'test'
+  ...
+# Subtest: paired views, iris, channel echo
+ok 21 - paired views, iris, channel echo
+  ---
+  duration_ms: 0.212448
+  type: 'test'
+  ...
+# Subtest: paired views, echo, channel echo
+ok 22 - paired views, echo, channel echo
+  ---
+  duration_ms: 0.196349
+  type: 'test'
+  ...
+# Subtest: search equals brute force, silent
+ok 23 - search equals brute force, silent
+  ---
+  duration_ms: 58.603928
+  type: 'test'
+  ...
+# Subtest: search equals brute force, iris
+ok 24 - search equals brute force, iris
+  ---
+  duration_ms: 94.618455
+  type: 'test'
+  ...
+# Subtest: search equals brute force, echo
+ok 25 - search equals brute force, echo
+  ---
+  duration_ms: 87.362467
+  type: 'test'
+  ...
+# Subtest: winner ordering is deterministic
+ok 26 - winner ordering is deterministic
+  ---
+  duration_ms: 34.930005
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 1 is valid and has a doomed world
+ok 27 - generated atlas seed 1 is valid and has a doomed world
+  ---
+  duration_ms: 0.913639
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 2 is valid and has a doomed world
+ok 28 - generated atlas seed 2 is valid and has a doomed world
+  ---
+  duration_ms: 0.582608
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 3 is valid and has a doomed world
+ok 29 - generated atlas seed 3 is valid and has a doomed world
+  ---
+  duration_ms: 0.284263
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 4 is valid and has a doomed world
+ok 30 - generated atlas seed 4 is valid and has a doomed world
+  ---
+  duration_ms: 0.616088
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 5 is valid and has a doomed world
+ok 31 - generated atlas seed 5 is valid and has a doomed world
+  ---
+  duration_ms: 0.32039
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 6 is valid and has a doomed world
+ok 32 - generated atlas seed 6 is valid and has a doomed world
+  ---
+  duration_ms: 0.322907
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 7 is valid and has a doomed world
+ok 33 - generated atlas seed 7 is valid and has a doomed world
+  ---
+  duration_ms: 0.450683
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 8 is valid and has a doomed world
+ok 34 - generated atlas seed 8 is valid and has a doomed world
+  ---
+  duration_ms: 0.465195
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 9 is valid and has a doomed world
+ok 35 - generated atlas seed 9 is valid and has a doomed world
+  ---
+  duration_ms: 8.284103
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 10 is valid and has a doomed world
+ok 36 - generated atlas seed 10 is valid and has a doomed world
+  ---
+  duration_ms: 0.447225
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 11 is valid and has a doomed world
+ok 37 - generated atlas seed 11 is valid and has a doomed world
+  ---
+  duration_ms: 0.492465
+  type: 'test'
+  ...
+# Subtest: generated atlas seed 12 is valid and has a doomed world
+ok 38 - generated atlas seed 12 is valid and has a doomed world
+  ---
+  duration_ms: 0.526943
+  type: 'test'
+  ...
+# Subtest: atlas rejects unknown field
+ok 39 - atlas rejects unknown field
+  ---
+  duration_ms: 0.319462
+  type: 'test'
+  ...
+# Subtest: atlas rejects bad weight
+ok 40 - atlas rejects bad weight
+  ---
+  duration_ms: 0.126679
+  type: 'test'
+  ...
+# Subtest: atlas rejects bad sendAfter
+ok 41 - atlas rejects bad sendAfter
+  ---
+  duration_ms: 0.112915
+  type: 'test'
+  ...
+# Subtest: atlas rejects duplicate id
+ok 42 - atlas rejects duplicate id
+  ---
+  duration_ms: 0.13534
+  type: 'test'
+  ...
+# Subtest: atlas rejects bad tile
+ok 43 - atlas rejects bad tile
+  ---
+  duration_ms: 0.118917
+  type: 'test'
+  ...
+# Subtest: atlas rejects bad signal
+ok 44 - atlas rejects bad signal
+  ---
+  duration_ms: 0.134643
+  type: 'test'
+  ...
+# Subtest: removal may arrive before its addition
+ok 45 - removal may arrive before its addition
+  ---
+  duration_ms: 0.295404
+  type: 'test'
+  ...
+# Subtest: unobserved concurrent tag survives
+ok 46 - unobserved concurrent tag survives
+  ---
+  duration_ms: 0.121417
+  type: 'test'
+  ...
+# Subtest: repeated operations are idempotent
+ok 47 - repeated operations are idempotent
+  ---
+  duration_ms: 0.092133
+  type: 'test'
+  ...
+# Subtest: history: concurrent seats are linearizable
+ok 48 - history: concurrent seats are linearizable
+  ---
+  duration_ms: 2.409992
+  type: 'test'
+  ...
+# Subtest: history: two accepted bits for one seat are impossible
+ok 49 - history: two accepted bits for one seat are impossible
+  ---
+  duration_ms: 0.52764
+  type: 'test'
+  ...
+# Subtest: history: lost reply may have taken effect
+ok 50 - history: lost reply may have taken effect
+  ---
+  duration_ms: 0.168638
+  type: 'test'
+  ...
+# Subtest: sequence zero equals the original scoring
+ok 51 - sequence zero equals the original scoring
+  ---
+  duration_ms: 0.298814
+  type: 'test'
+  ...
+# Subtest: a later correction never changes an earlier sequence
+ok 52 - a later correction never changes an earlier sequence
+  ---
+  duration_ms: 0.176874
+  type: 'test'
+  ...
+# Subtest: overlap uses the latest accepted sequence
+ok 53 - overlap uses the latest accepted sequence
+  ---
+  duration_ms: 0.11377
+  type: 'test'
+  ...
+1..53
+# tests 53
+# suites 0
+# pass 53
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1086.32106
